@@ -18,4 +18,3 @@ The **HR Recruitment Portal (HRP)** is an internal Appian application rebuilt in
 
 ## Version Control & Data Privacy
 * **Appian Native Version Control:** Appian natively manages object versioning, revision history, and deployment/object dependencies directly inside the Appian platform, eliminating the need for an external Git repository or separate project board for this solo build.
-* **Data Security & Privacy:** Because this project connects to NYC OMB internship workflows, underlying source code, environment details, and agency data are kept private in accordance with municipal data security and privacy policies.
