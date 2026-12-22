@@ -4,11 +4,7 @@
 The **HR Recruitment Portal (HRP)** is an internal Appian application rebuilt in **Appian Community Edition (v26.9)** for CISC 4900 (Fall 2026), inspired by internship recruitment workflows at NYC OMB. It replaces fragmented manual tracking and rigid legacy processes with a centralized system for submitting and governing internship position requests, browsing openings and submitting applications, reviewing candidates with inline document viewing, flagging multi-role candidate conflicts, and partitioning candidate documents in Appian Knowledge Center.
 
 ## Live Demo
-
-
-
-
-
+https://github.com/user-attachments/assets/382aa57e-f464-4669-ad47-a6fdbe30eac5
 
 ## Architecture & Workspaces
 * **Careers Portal (`HRP_InternshipPortal`):** Three-pane internship browser and application intake form with keyword, taskforce, and internship level filtering, filter reset, required-field and email-confirmation validation, `a!submitUploadedFiles()` file commitment, `local!isSubmitting` double-submission protection, and a submission confirmation banner.
