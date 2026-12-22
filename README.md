@@ -3,10 +3,17 @@
 ## Overview
 The **HR Recruitment Portal (HRP)** is an internal Appian application rebuilt in **Appian Community Edition (v26.9)** for CISC 4900 (Fall 2026), inspired by internship recruitment workflows at NYC OMB. It replaces fragmented manual tracking and rigid legacy processes with a centralized system for submitting and governing internship position requests, browsing openings and submitting applications, reviewing candidates with inline document viewing, flagging multi-role candidate conflicts, and partitioning candidate documents in Appian Knowledge Center.
 
+## Live Demo
+
+
+
+
+
+
 ## Architecture & Workspaces
 * **Careers Portal (`HRP_InternshipPortal`):** Three-pane internship browser and application intake form with keyword, taskforce, and internship level filtering, filter reset, required-field and email-confirmation validation, `a!submitUploadedFiles()` file commitment, `local!isSubmitting` double-submission protection, and a submission confirmation banner.
-* **Taskforce Workspace (`HRP_TaskforceSite`):** Department-focused workspace for reviewing unit applicants, inspecting candidate profiles and inline resumes/cover letters, applying batch or individual review stage updates, viewing multi-role conflict indicators, and submitting new position requisitions.
-* **PMA Workspace (`HRP_PmaSite`):** Centralized governance hub for approving, editing, closing, and reopening position requests, provisioning position folders when needed, mediating multi-role candidate conflicts, and recording final hiring decisions.
+* **Taskforce Workspace (`HRP_Taskforce`):** Department-focused workspace for reviewing unit applicants, inspecting candidate profiles and inline resumes/cover letters, applying batch or individual review stage updates, viewing multi-role conflict indicators, and submitting new position requisitions.
+* **PMA Workspace (`HRP_Pma`):** Centralized governance hub for approving, editing, closing, and reopening position requests, provisioning position folders when needed, mediating multi-role candidate conflicts, and recording final hiring decisions.
 
 ## Data Model & Document Partitioning
 * **Synced Record Types:**
